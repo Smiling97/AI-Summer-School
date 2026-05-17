@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Institution Cities Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    #map { height: 100vh; width: 100%; }
+    .legend {
+      background: white;
+      padding: 10px 12px;
+      border-radius: 8px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+      line-height: 1.4;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>
+    const map = L.map('map').setView([20, 10], 2);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    function getRadius(count) {
+      if (count >= 4) return 12;
+      if (count === 3) return 10;
+      if (count === 2) return 8;
+      return 5;
+    }
+
+    function getColor(count) {
+      if (count >= 4) return '#7b61ff';
+      if (count === 3) return '#ef476f';
+      if (count === 2) return '#ff9f1c';
+      return '#2d8cff';
+    }
+
+    fetch('institution_cities.geojson')
+      .then(res => res.json())
+      .then(data => {
+        L.geoJSON(data, {
+          pointToLayer: function(feature, latlng) {
+            return L.circleMarker(latlng, {
+              radius: getRadius(feature.properties.student_count),
+              fillColor: getColor(feature.properties.student_count),
+              color: '#ffffff',
+              weight: 1.5,
+              opacity: 1,
+              fillOpacity: 0.9
+            });
+          },
+          onEachFeature: function(feature, layer) {
+            const p = feature.properties;
+            layer.bindPopup(`
+              <b>${p.city}</b><br>
+              Country: ${p.country}<br>
+              Students: ${p.student_count}
+            `);
+          }
+        }).addTo(map);
+      });
+
+    const legend = L.control({position: 'bottomright'});
+    legend.onAdd = function() {
+      const div = L.DomUtil.create('div', 'legend');
+      div.innerHTML = `
+        <b>Students per city</b><br>
+        <span style="color:#2d8cff;">●</span> 1<br>
+        <span style="color:#ff9f1c;">●</span> 2<br>
+        <span style="color:#ef476f;">●</span> 3<br>
+        <span style="color:#7b61ff;">●</span> 4
+      `;
+      return div;
+    };
+    legend.addTo(map);
+  </script>
+</body>
+</html>

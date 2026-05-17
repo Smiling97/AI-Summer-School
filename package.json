@@ -1,0 +1,533 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Nashville",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-86.7816, 36.1627]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pittsburgh",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-79.9959, 40.4406]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Cambridge, Massachusetts",
+        "country": "United States",
+        "student_count": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-71.1097, 42.3736]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Los Angeles",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-118.2437, 34.0522]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Atlanta",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-84.388, 33.749]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Durham",
+        "country": "United States",
+        "student_count": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-78.8986, 35.994]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "St. Louis",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-90.1994, 38.627]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "New York City",
+        "country": "United States",
+        "student_count": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.006, 40.7128]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Ann Arbor",
+        "country": "United States",
+        "student_count": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-83.743, 42.2808]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Maryville, Missouri",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.8725, 40.3461]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Austin",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.7431, 30.2672]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Berkeley",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.273, 37.8715]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Boston",
+        "country": "United States",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-71.0589, 42.3601]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Barcelona",
+        "country": "Spain",
+        "student_count": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.1734, 41.3851]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Fontainebleau",
+        "country": "France",
+        "student_count": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.7, 48.4029]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "London",
+        "country": "United Kingdom",
+        "student_count": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.1278, 51.5074]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Birmingham",
+        "country": "United Kingdom",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.8904, 52.4862]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Oxford",
+        "country": "United Kingdom",
+        "student_count": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.2577, 51.752]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Liverpool",
+        "country": "United Kingdom",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.9916, 53.4084]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Erlangen",
+        "country": "Germany",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [11.012, 49.5897]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Munich",
+        "country": "Germany",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [11.582, 48.1351]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Carcavelos",
+        "country": "Portugal",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.3356, 38.6766]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Zurich",
+        "country": "Switzerland",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.5417, 47.3769]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Paris",
+        "country": "France",
+        "student_count": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.3522, 48.8566]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Cergy",
+        "country": "France",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.0761, 49.0364]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Lund",
+        "country": "Sweden",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.191, 55.7047]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Toulouse",
+        "country": "France",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1.4442, 43.6047]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Milan",
+        "country": "Italy",
+        "student_count": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.19, 45.4642]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Rome",
+        "country": "Italy",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.4964, 41.9028]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Maastricht",
+        "country": "Netherlands",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [5.69, 50.8514]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Athens",
+        "country": "Greece",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [23.7275, 37.9838]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Accra",
+        "country": "Ghana",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.187, 5.6037]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Nairobi",
+        "country": "Kenya",
+        "student_count": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8172, -1.2864]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Karachi",
+        "country": "Pakistan",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [67.0011, 24.8607]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Manipal",
+        "country": "India",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [74.7856, 13.349]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Ahmedabad",
+        "country": "India",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5714, 23.0225]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Jamshedpur",
+        "country": "India",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [86.2029, 22.8046]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Semenyih",
+        "country": "Malaysia",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.8734, 2.9516]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Singapore",
+        "country": "Singapore",
+        "student_count": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.8198, 1.3521]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Seoul",
+        "country": "Korea (the Republic of)",
+        "student_count": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [126.978, 37.5665]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Quezon City",
+        "country": "Philippines",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [121.0437, 14.676]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Xi'an",
+        "country": "China",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [108.9398, 34.3416]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Changchun",
+        "country": "China",
+        "student_count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [125.3235, 43.8171]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Hong Kong",
+        "country": "Hong Kong (SAR)",
+        "student_count": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [114.1694, 22.3193]
+      }
+    }
+  ]
+}
